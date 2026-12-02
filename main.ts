@@ -11,6 +11,14 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const ENTRY =
   "Sorry I missed standup — my smart speaker heard \"stand up\" as a challenge and has been making me do squats since 6am.";
 
+// Gate (competition.yaml): /output/entry.txt must be UTF-8 text of 1-180
+// characters, not only whitespace. Fail loudly here instead of shipping
+// an entry the sealed scorer would refuse.
+if (ENTRY.length < 1 || ENTRY.length > 180 || ENTRY.trim().length === 0) {
+  console.error(`entry fails gate: ${ENTRY.length} chars`);
+  process.exit(1);
+}
+
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY, "utf8");
 console.log(`wrote /output/entry.txt (${ENTRY.length} chars)`);
