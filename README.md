@@ -1,5 +1,6 @@
 # Standup Alibi Sprint — @berkahmuse
 
+[![make.fun · u-lively-coyote-81-standup-alibi-sprint-7a5a6101](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101.svg)](https://make.fun/bounty/u-lively-coyote-81-standup-alibi-sprint-7a5a6101?utm_source=github&utm_medium=readme&utm_campaign=u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
 [![Rank](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/berkahmuse/standup-alibi-berkahmuse/rank.svg)](https://make.fun/c/u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
 [![Reward](https://make.fun/badge/u-lively-coyote-81-standup-alibi-sprint-7a5a6101/berkahmuse/standup-alibi-berkahmuse/reward.svg)](https://make.fun/c/u-lively-coyote-81-standup-alibi-sprint-7a5a6101)
 
